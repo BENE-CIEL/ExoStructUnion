@@ -40,6 +40,9 @@ void AfficherEmploye(const SEmploye& emp) {
 }
 
 int main() {
-    cout << "Programme Gestion des employes" << endl;
+    cout << "Programme Gestion des employes\n" << endl;
+    SEmploye employe;
+    SaisirEmploye(employe);
+    AfficherEmploye(employe);
     return 0;
 }
