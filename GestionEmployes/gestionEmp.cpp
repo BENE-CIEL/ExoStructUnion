@@ -32,8 +32,14 @@ void SaisirEmploye(SEmploye& emp) {
     cin >> emp.datePrisePoste.jour >> emp.datePrisePoste.mois >> emp.datePrisePoste.annee;
 }
 
+void AfficherEmploye(const SEmploye& emp) {
+    cout << "\n--- Fiche Employe ---" << endl;
+    cout << "Nom / Prenom        : " << emp.nom << " " << emp.prenom << endl;
+    cout << "Date d'embauche     : " << emp.dateEmbauche.jour << "/" << emp.dateEmbauche.mois << "/" << emp.dateEmbauche.annee << endl;
+    cout << "Date prise de poste : " << emp.datePrisePoste.jour << "/" << emp.datePrisePoste.mois << "/" << emp.datePrisePoste.annee << endl;
+}
+
 int main() {
     cout << "Programme Gestion des employes" << endl;
-    SEmploye emp1 = { "Benelkadi", "Abdoullah", { 1, 9, 2026 }, { 15, 9, 2026 } };
     return 0;
 }
